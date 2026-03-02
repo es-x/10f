@@ -23,7 +23,7 @@ EOF
 # устанавливаем для task/dir2/hello.sh права rwxrw-r--
 chmod 0765 dir2/hello.sh
 # сохраняем список файлов task/dir2 в task/dir2/list.txt
- ls -l dir2/ >> dir2/list.txt
+ls -l dir2/ >> dir2/list.txt
 # копируем содержимое каталога task/dir2 в каталог task/dir3/dir4
 cp -aR dir2/* dir3/dir4/
 # записываем в task/dir1/summary.txt список файлов с расширением *.txt
